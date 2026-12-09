@@ -1,22 +1,54 @@
 """
-Name: (put your name here)
+Name: Brook Koester
 Peers: (add any collaborators)
 References: (anything you checked to solve this)
 """
 
 def get_letter():
     """ Add your own Docstring """
+    while True:
+        letter = input("Give an single uppercase letter: ")
+        
+        if len(letter) != 1:
+            print("Error: it needs to be a single character.")
+        elif letter != "A" and letter != "B" and letter != "C":
+            print("Error: You provided the wrong character.")
+        else:
+            return letter
+
     # remove the default return and add your code
-    return ""
 
 def get_digit():
     """ Add your own Docstring """
+    while True:
+        digit = input("Give an single number character: ")
+        if not digit.isdigit():
+            print("Error: You provided the wrong character.")
+        elif int(digit) < 1 or int(digit) > 3:
+            print("Error: digit needs to be in [1,3].")
+        else:
+            return digit
     # remove the default return and add your code
-    return 0
+
 
 
 def check_pattern(letter, digit, lst):
     """ Add your own Docstring """
+     result = ""
+    for s in st_list:
+        found = False
+       
+        for i in range(len(s)):
+            if s[i] == letter:
+                for j in range(i + 1, len(s)):
+                    if s[j] == digit:
+                        found = True
+        if found:
+            if result != "":
+                result = result + " "
+            result = result + s
+    print(result)
+
     # remove the default pass and add your code
     pass
 
@@ -43,8 +75,14 @@ def main ():
     # -------------------------------------------------
 
     # Your code Here
-
-    # -------------------------------------------------
+   while True:
+        letter = get_letter()
+        digit = get_digit()
+        print("Strings with the pattern:")
+        check_pattern(letter, digit)
+        again = input("Try Again? (y/n): ")
+        if again != "y":
+            break    # -------------------------------------------------
     # No need to modify anything Below this line
     print("The End")
     
