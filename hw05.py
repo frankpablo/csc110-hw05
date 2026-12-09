@@ -1,5 +1,5 @@
 """
-Name: Brook Koester
+Name: Brook Suzanne Koester
 Peers: (add any collaborators)
 References: (anything you checked to solve this)
 """
